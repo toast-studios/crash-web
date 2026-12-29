@@ -25,7 +25,7 @@ const startPractice = () => {
     }
 
     const randomNum = Math.floor(Math.random() * (100 - 10 + 1)) + 10;
-    const randomProfile = `https://d1ug5xjyltvxmg.cloudfront.net/profile_pictures/${randomNum}.png`;
+    const randomProfile = `https://us-superapp-assets-gcp.toaststudios.io/profile_pictures/${randomNum}.png`;
     localStorageUtil.setItem(
       LOCAL_STORAGE_KEYS.OPPONENT_PROFILE_PICTURE,
       randomProfile,
