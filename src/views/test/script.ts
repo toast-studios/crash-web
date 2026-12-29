@@ -39,9 +39,9 @@ const mockLobby = {
 const mockPlayers: StoreData["players"] = {
   "6926ff70d3a7948fbc6b0f11": {
     username: "EASY---IslaBFrenzy",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/705.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/705.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/705.png",
+      "https://fw-users-gcp.freewingames.com/gspp/705.png",
     gameUserId: "6926ff70d3a7948fbc6b0f11",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -51,9 +51,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fdca8d3a79485be1abea1": {
     username: "MEDIUM---AshleyDPro",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/218.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/218.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/218.png",
+      "https://fw-users-gcp.freewingames.com/gspp/218.png",
     gameUserId: "692fdca8d3a79485be1abea1",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -63,9 +63,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fdd21d3a794a78f5c3481": {
     username: "SUPER_EASY---ZoeNXo",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/791.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/791.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/791.png",
+      "https://fw-users-gcp.freewingames.com/gspp/791.png",
     gameUserId: "692fdd21d3a794a78f5c3481",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -75,9 +75,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fdf00d3a7943572560421": {
     username: "MEDIUM---NoahSVR",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/226.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/226.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/226.png",
+      "https://fw-users-gcp.freewingames.com/gspp/226.png",
     gameUserId: "692fdf00d3a7943572560421",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -87,9 +87,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fe0a4d3a794adf566c181": {
     username: "HITMAN_JOLLY---LilyPClutch",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/494.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/494.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/494.png",
+      "https://fw-users-gcp.freewingames.com/gspp/494.png",
     gameUserId: "692fe0a4d3a794adf566c181",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -99,9 +99,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fe1c2d3a79402e36166e1": {
     username: "HARD---AidenZInIt",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/760.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/760.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/760.png",
+      "https://fw-users-gcp.freewingames.com/gspp/760.png",
     gameUserId: "692fe1c2d3a79402e36166e1",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -111,9 +111,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fe554d3a7940eb214d571": {
     username: "SUPER_EASY---OliverOOnFire",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/364.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/364.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/364.png",
+      "https://fw-users-gcp.freewingames.com/gspp/364.png",
     gameUserId: "692fe554d3a7940eb214d571",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -123,9 +123,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fe5fad3a7943e242e7221": {
     username: "MEDIUM_TWO---EvaTWorks",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/312.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/312.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/312.png",
+      "https://fw-users-gcp.freewingames.com/gspp/312.png",
     gameUserId: "692fe5fad3a7943e242e7221",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -135,9 +135,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "692fec6bd3a7941f113748d1": {
     username: "HITMAN_JOLLY---EricaMDaily",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/546.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/546.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/546.png",
+      "https://fw-users-gcp.freewingames.com/gspp/546.png",
     gameUserId: "692fec6bd3a7941f113748d1",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
@@ -147,9 +147,9 @@ const mockPlayers: StoreData["players"] = {
   },
   "693007c4d3a7941dc32552d1": {
     username: "RadiantAssassin5418",
-    profilePicture: "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/140.png",
+    profilePicture: "https://fw-users-gcp.freewingames.com/gspp/140.png",
     fallbackImageUrl:
-      "https://fw-users.s3.ap-south-1.amazonaws.com/gspp/140.png",
+      "https://fw-users-gcp.freewingames.com/gspp/140.png",
     gameUserId: "693007c4d3a7941dc32552d1",
     networkStatus: 0,
     extraTurnTimeLeft: 0,
