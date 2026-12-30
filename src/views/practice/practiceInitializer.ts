@@ -39,7 +39,7 @@ const startPractice = () => {
 
     const getUserProfilePicture =
       localStorageUtil.getItem(LOCAL_STORAGE_KEYS.PLAYER_PROFILE_PICTURE) ||
-      "https://d29i2jg7pajoz0.cloudfront.net/avatars/8.png";
+      "https://fw-users-gcp.freewingames.com/avatars/8.png";
 
     practicePhaseOneData.players[
       practicePhaseOneData.gameUserId
